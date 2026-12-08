@@ -1,5 +1,7 @@
-# Maki Nagase
+# ECO-SYS Developer Platform Portal
 
-![ Maki Nagase ](https://github.com/yuma-722.png?size=200)
+**Domain:** Ecosystem platform services
 
-GitHub profile: https://github.com/yuma-722
+**Project concept:** Connect developer tooling, release workflows, and shared services into a coherent ECO-SYS platform.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
