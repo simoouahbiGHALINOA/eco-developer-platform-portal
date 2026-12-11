@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-developer-platform-portal",
+  "iv": "ajnvwI577TJC-fTz",
+  "authTag": "qlvCwtu_OKV75eTUIzjqlA",
+  "ciphertext": "RJNbadNOb48BAsIY_EMzfqfrYhRGNt1qHnEk-t_jpm0Wqi34TlJ_WNkjMpRpV2p9lS0ZWCkK7sBgbt2FdqNU4xpnVgN2zaAm4ql-CxfblUBd9zkFslGqzkbxMt-09teSQBnWX4WBU1X0ffh4j7qg_jdmpUv8E5WzpZCUrSDVk8X-TyX6uY1YB3YEDwfEi1ZouIRHyWUHrokT4r2nV2iu3k8Swi9KjgvNYd3LU-cXEY9KDh_RXCEzaSJvM1Twk3kcGPcPRgC9-CAKlUqlxlBIgWbD7P5nU041qKW1iIsKkYBY-9fXE6-3iTWph-lh8IPbrtNkyExY-UirNZMxLyQi3OGm446BncCHW39xol1Isr7hdRivULnkxKFAUqyNa85FiVEYT_yJuyQerWE2oI7buyiTR0U6Ro03rpmq-RMMP5K151RJX3xVqH8O5wd9AosGPuNuH0cI8dWHJSzMLt3V3GOhxKXAo7nApLbiAmddglnFPPPs7sjQJ03vWnLhop7FPIKVISkcqa36T2SXy0aAqe0GqsYCPBAdEgR12pdjdSWtybqBKLpUFwUPHdRmjiiC7yyIlvTnxygo6clST2vlgN526N7bW2V36z2lRCiflP3n77tvnL7RcEqJ9n5xYiKeKfSug2GJ3TDRWUXA5YZQex46opms9TKLTXTLUYdqPwEFASqkG9cl62FY3H2fJ3c6qUxRWlRdUyh7IZb7NJkFZRL92wXDeWvDu0e1mosdKvO7j3TgAnQPBeoce0KboAW5nzG-PrjqvWY2jnvNQA",
+  "encryptedAt": "2026-12-11T06:26:06.375Z"
+}
